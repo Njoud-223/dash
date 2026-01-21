@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #4b0d64;
+    color: white;
+    text-align: center;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 180px;
+}
+
+.center-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.platforms {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.platform-logo {
+    width: 55px;
+    height: 55px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.platform-logo:hover {
+    transform: scale(1.15);
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.card {
+    background-color: white;
+    color: black;
+    width: 180px;
+    padding: 20px 10px;
+    border-radius: 16px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}

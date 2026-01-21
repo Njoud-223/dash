@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <img src="logo.jpg" alt="Company Logo" class="logo">
+
+    
+    <div class="center-section">
+
+       
+        <div class="platforms">
+            <img src="snapchat.jpg" class="platform-logo" onclick="selectPlatform('snapchat')">
+            <img src="tiktok.jpg" class="platform-logo" onclick="selectPlatform('tiktok')">
+            <img src="x.jpg" class="platform-logo" onclick="selectPlatform('x')">
+        </div>
+
+
+        <div class="header">
+            <button onclick="prevDate()">⬅</button>
+            <h2 id="currentDate"></h2>
+            <button onclick="nextDate()">➡</button>
+        </div>
+
+        
+        <div class="cards">
+            <div class="card">
+                <h3>المشاهدات</h3>
+                <p id="views"></p>
+            </div>
+            <div class="card">
+                <h3>الكليك</h3>
+                <p id="clicks"></p>
+            </div>
+            <div class="card">
+                <h3>زوار الصفحة</h3>
+                <p id="visitors"></p>
+            </div>
+            <div class="card">
+                <h3>الإعجابات</h3>
+                <p id="likes"></p>
+            </div>
+            <div class="card">
+                <h3>التكلفة</h3>
+                <p id="cost"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
